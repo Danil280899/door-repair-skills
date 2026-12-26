@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this material, please credit it as below."
+title: "Door Repair: a Claude Code plugin for doors"
+type: software
+version: 1.0.0
+date-released: 2026-12-26
+authors:
+  - name: "Master Door Solutions"
+    city: "Los Angeles"
+    region: "California"
+    country: US
+    website: "https://masterdoorsolutions.com"
+repository-code: "https://github.com/Danil280899/door-repair-skills"
+url: "https://masterdoorsolutions.com/guides/"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - door repair
+  - door installation
+  - door measuring
+  - door closer
+  - sliding door repair

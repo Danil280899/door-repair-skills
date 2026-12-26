@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "door-repair",
+  "displayName": "Door Repair",
+  "version": "1.0.0",
+  "description": "Door diagnosis, measuring, frame damage, door selection, door closers and quote checking, written by a working door repair company. Covers doors that stick, sag, won't latch or won't slide, handing and rough openings, rotted or split jambs, and storefront doors.",
+  "author": {
+    "name": "Master Door Solutions",
+    "email": "danil@masterdoorsolutions.com",
+    "url": "https://masterdoorsolutions.com"
+  },
+  "homepage": "https://github.com/Danil280899/door-repair-skills",
+  "repository": "https://github.com/Danil280899/door-repair-skills",
+  "documentationUrl": "https://github.com/Danil280899/door-repair-skills#readme",
+  "supportUrl": "https://github.com/Danil280899/door-repair-skills/issues",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": [
+    "door-repair",
+    "door-installation",
+    "home-repair",
+    "home-improvement",
+    "diy",
+    "sliding-door",
+    "door-frame",
+    "door-closer",
+    "measuring",
+    "construction"
+  ]
+}

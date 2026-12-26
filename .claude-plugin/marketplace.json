@@ -1,0 +1,18 @@
+{
+  "name": "master-door-solutions",
+  "description": "Door repair and door installation skills for Claude Code.",
+  "owner": {
+    "name": "Master Door Solutions",
+    "email": "danil@masterdoorsolutions.com",
+    "url": "https://masterdoorsolutions.com"
+  },
+  "plugins": [
+    {
+      "name": "door-repair",
+      "source": "./",
+      "description": "Diagnose, measure, choose and price door work: sticking doors, sliders, jambs, door closers and storefront doors.",
+      "category": "home-improvement",
+      "tags": ["door-repair", "home-repair", "measuring", "diy"]
+    }
+  ]
+}
