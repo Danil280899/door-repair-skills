@@ -2,6 +2,8 @@
 
 Seven skills that help Claude find out why a door won't close, measure for a new one, judge a damaged frame, pick a material, adjust a door closer and read a quote. The content comes from the repair guides of [Master Door Solutions](https://masterdoorsolutions.com), a door repair and installation company in Los Angeles, and links back to them. Most of it applies to any US house or shop. Only the price table is local.
 
+Watch first: [how to install and use it](https://youtu.be/LC4Hv6u_kKI), a 1:44 video on YouTube.
+
 ## Install
 
 In Claude Code:
